@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; }
+        .container { width: 100%; max-width: 600px; margin: 0 auto; border: 1px solid #eee; }
+        .header { background-color: #923330; color: #ffffff; padding: 30px; text-align: center; }
+        .content { padding: 40px; }
+        .footer { background-color: #f4f4f4; padding: 20px; text-align: center; font-size: 12px; color: #999; }
+        .alert-box { background-color: #fdf2f2; border: 1px dashed #923330; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .security-box { background-color: #fffbeb; border: 1px solid #f59e0b; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .btn { background-color: #923330; color: white !important; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; }
+        .signature { margin-top: 30px; color: #555; }
+        .transaction-badge { background-color: #f3f4f6; padding: 4px 8px; border-radius: 4px; font-family: monospace; font-weight: bold; font-size: 13px; color: #059669; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 style="margin: 0; font-size: 24px;">PECCII 2026</h1>
+            <p style="margin: 5px 0 0; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8;">Action Required: Complete Your Registration</p>
+        </div>
+        
+        <div class="content">
+            <p>Dear <strong>{{to_name}}</strong>,</p>
+            
+            <p>Thank you for registering for the <strong>PECCII 2026</strong> international conference.</p>
+
+            <p>We have confirmed your payment for Paper ID: <strong>{{paper_id}}</strong>. Your registered Transaction ID is: <span class="transaction-badge">{{transaction_id}}</span>.</p>
+            
+            <p>However, our records show that the <strong>2nd phase of your registration (Detailed Profile)</strong> is still pending.</p>
+
+            <div class="security-box">
+                <p style="margin: 0; font-weight: bold; color: #b45309;">⚠️ Security Notice:</p>
+                <p style="margin: 5px 0 0; font-size: 13px; color: #92400e;">
+                    <strong>Do NOT share your Transaction ID with anyone.</strong> This ID is unique to your registration and is required to access your profile and download your official receipt.
+                </p>
+            </div>
+
+            <p>To finalize your registration and generate your official receipt, please complete the required information by clicking the link below:</p>
+
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="https://peccii.pust.ac.bd/complete-registration-details?transaction_id={{transaction_id}}&email={{to_email}}&paper_id={{paper_id}}" class="btn">
+                    Complete Phase 2 Now
+                </a>
+            </div>
+
+            <div class="alert-box">
+                <p style="margin: 0; font-weight: bold; color: #923330;">Why is this needed?</p>
+                <p style="margin: 5px 0 0; font-size: 13px;">Phase 2 collects your paper title, affiliation, presenter details, and presentation mode (Online/Offline) which are essential for the conference program and your official receipt.</p>
+            </div>
+
+            <p>If you have already completed this step recently, please disregard this email. For any assistance, feel free to reach out to us by replying directly to this email.</p>
+
+            <div class="signature">
+                <p style="margin: 0;">Best regards,</p>
+                <p style="margin: 5px 0 0; font-weight: bold; color: #333;">Sincerely, the Development Team</p>
+                <p style="margin: 0; font-size: 13px;">PECCII 2026 Technical Team</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            PECCII 2026 | International Conference<br>
+            Pabna University of Science and Technology (PUST), Bangladesh<br>
+            <a href="https://peccii.pust.ac.bd" style="color: #923330; text-decoration: none;">peccii.pust.ac.bd</a>
+        </div>
+    </div>
+</body>
+</html>

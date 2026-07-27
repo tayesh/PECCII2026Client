@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+}
+
+
+.sansation-light {
+  font-family: "Sansation", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.sansation-regular {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sansation-bold {
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.sansation-light-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.sansation-regular-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.sansation-bold-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.times {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.tinos-bold {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.bungee {
+  font-family: "Share Tech Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+@keyframes gradient-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+@keyframes dotMoveTop {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes dotMoveRight {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes dotMoveBottom {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes dotMoveLeft {
+  0% {
+    transform: translateY(100%);
+  }
+
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+
+
+@keyframes enhancedPulse {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+    opacity: 1;
+  }
+
+  50% {
+    background-position: 100% 50%;
+    opacity: 0.8;
+  }
+}
+
+
+@keyframes people-slide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* continuous sliding container */
+.people-infinite {
+    display: flex;
+    width: max-content;
+    animation: people-slide 200s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 5s linear infinite; /* Adjust duration as needed */
+}
+
+
+
+
+
+
+
+/* 🔮 Animated gradient variants */
+.animated-gradient-pink {
+  background: linear-gradient(to right, #f73535, #ff389c, #f73535);
+  background-size: 200% 200%;
+  animation: gradient-flow 2s ease-in-out infinite;
+}
+
+.animated-gradient-purple {
+  background: linear-gradient(to right, #5d5fee, #c289f7, #5d5fee);
+  background-size: 200% 200%;
+  animation: gradient-flow 2s ease-in-out infinite;
+}
+
+.animated-gradient-blue {
+  background: linear-gradient(to right, #3b82f6, #14b8a6, #3b82f6);
+  background-size: 200% 200%;
+  animation: gradient-flow 2s ease-in-out infinite;
+}
+
+.animated-gradient-amber {
+  background: linear-gradient(to right, #f97316, #fda547, #f97316);
+  background-size: 200% 200%;
+  animation: gradient-flow 2s ease-in-out infinite;
+}
+
+.animated-gradient-green {
+  background: linear-gradient(to right, #7d1717, #b83838, #7d1717);
+  background-size: 200% 200%;
+  animation: gradient-flow 2s ease-in-out infinite;
+}

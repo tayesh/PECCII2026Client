@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; }
+        .container { width: 100%; max-width: 600px; margin: 0 auto; border: 1px solid #eee; }
+        .header { background-color: #923330; color: #ffffff; padding: 30px; text-align: center; }
+        .content { padding: 40px; }
+        .footer { background-color: #f4f4f4; padding: 20px; text-align: center; font-size: 12px; color: #999; }
+        .alert-box { background-color: #fdf2f2; border: 1px dashed #923330; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .btn { background-color: #923330; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; }
+        .signature { margin-top: 30px; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 style="margin: 0; font-size: 24px;">PECCII 2026</h1>
+            <p style="margin: 5px 0 0; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8;">Important Registration Update</p>
+        </div>
+        
+        <div class="content">
+            <p>Dear <strong>{{to_name}}</strong>,</p>
+            
+            <p>I am writing to you on behalf of the technical development team for the <strong>PECCII 2026</strong> international conference.</p>
+
+            <p>During a recent server migration and security synchronization, we encountered a technical error that unfortunately resulted in the loss of some uploaded documents. We have identified that your <strong>{{missing_items}}</strong> (associated with Paper ID: <strong>{{paper_id}}</strong>) was affected by this error.</p>
+
+            <p>We sincerely apologize for this inconvenience. To ensure your registration remains fully valid and eligible for publication, we kindly request your assistance.</p>
+
+            <div class="alert-box">
+                <p style="margin: 0; font-weight: bold; color: #923330;">Required Action:</p>
+                <p style="margin: 5px 0 0;">Please <strong>reply to this email</strong> with your <strong>{{missing_items}}</strong> attached.</p>
+            </div>
+
+            <p>Thank you for your patience and for being a part of PECCII 2026. If you have any questions, please feel free to reach out to us by replying directly to this email. You can also verify our team's identity on the <a href="https://peccii.pust.ac.bd/#dev-team" style="color: #923330; font-weight: bold; text-decoration: underline;">Official Conference Website</a>.</p>
+
+            <div class="signature">
+                <p style="margin: 0;">Best regards,</p>
+                <p style="margin: 5px 0 0; font-weight: bold; color: #333;">Sincerely, the Development Team</p>
+                <p style="margin: 0; font-size: 13px;">PECCII 2026 Technical Team</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            PECCII 2026 | International Conference<br>
+            Pabna University of Science and Technology (PUST), Bangladesh<br>
+            <a href="https://peccii.pust.ac.bd" style="color: #923330; text-decoration: none;">peccii.pust.ac.bd</a>
+        </div>
+    </div>
+</body>
+</html>
